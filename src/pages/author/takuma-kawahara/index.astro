@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import YouTubeEmbed from '../../../components/YouTubeEmbed.astro';
 const pageUrl = new URL('/author/takuma-kawahara/', Astro.site ?? Astro.url).href;
 const personId = `${pageUrl}#person`;
 const profileSchema = {
@@ -39,6 +40,12 @@ const profileSchema = {
       </figure>
     </div>
   </div>
+
+  <section class="section">
+    <div class="container prose">
+      <YouTubeEmbed id="qSYON8hZzjo" heading="代表の考え方を動画で" lead="実際の経営改善の事例や企業の数字を題材に、経営の問題と可能性を読み解くYouTubeチャンネルを運営しています。" />
+    </div>
+  </section>
 
   <section class="section">
     <div class="container grid-2 align-start">

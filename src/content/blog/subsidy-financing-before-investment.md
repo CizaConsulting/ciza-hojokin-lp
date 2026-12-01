@@ -17,6 +17,8 @@ officialSources:
     url: "https://shinjigyou-monodukuri.smrj.go.jp/document"
 draft: false
 directAnswer: "補助金を使う設備投資では、補助金の入金より前に設備代金などを支払う必要があります。申請前に支払条件、自己資金、借入可能額、補助対象外費用まで確認することが重要です。"
+videos:
+  - "33IO7-iR96s"
 ---
 
 # 補助金を使う設備投資は、採択前から資金繰りを考える

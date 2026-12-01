@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
 
 export async function getStaticPaths() {
   const posts = (await getCollection('blog')).filter((post) => !post.data.draft);
@@ -54,6 +55,8 @@ const articleSchema = {
         </div>
       )}
       <Content />
+
+      {post.data.videos.map((id) => <YouTubeEmbed id={id} />)}
 
       {post.data.officialSources.length > 0 && (
         <section class="official-sources">

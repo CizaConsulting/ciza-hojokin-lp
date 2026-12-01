@@ -13,6 +13,8 @@ officialSources:
     url: "https://chukentou-seichotoushi-hojo.jp/"
 draft: false
 directAnswer: "大規模成長投資補助金では、最低投資額を満たすことだけでなく、その投資を本当に実行できるか、資金調達や借入返済に無理がないか、賃上げを継続できる原資があるかまで一体で説明できることが重要です。"
+videos:
+  - "77-Dy-kw4DE"
 ---
 
 # 大規模成長投資補助金の投資額と資金調達｜借入・自己資金・賃上げ計画の考え方

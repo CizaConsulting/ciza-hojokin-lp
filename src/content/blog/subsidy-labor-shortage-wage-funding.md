@@ -13,6 +13,8 @@ officialSources:
     url: "https://shoryokuka.smrj.go.jp/"
 draft: false
 directAnswer: "「人がまったく採れない」。最近、経営者の方と話していて、この言葉が出てこない月はありません。"
+videos:
+  - "TJcmdIUDREk"
 ---
 
 # 省力化投資補助金 人手不足と賃上げ｜設備で原資をつくる判断

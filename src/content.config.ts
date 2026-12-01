@@ -20,6 +20,8 @@ const blog = defineCollection({
     })).default([]),
     draft: z.boolean().default(true),
     directAnswer: z.string().optional(),
+    // 本文の後に埋め込む YouTube 動画の ID（src/data/videos.ts に登録したもの）
+    videos: z.array(z.string()).default([]),
   }),
 });
 
