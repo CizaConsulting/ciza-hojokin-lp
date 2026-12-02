@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "verifiedAt": "2026-11-30T23:10:01.326Z",
+  "verifiedAt": "2026-12-02T23:09:20.056Z",
   "siteBaseUrl": "https://hojokin.ciza.co.jp",
-  "commit": "18d9ba7fcbc1a696466e88f9dcc12fbd03ad28e5",
+  "commit": "9bc52fb7f0ebef2bf0c512415f4859257a9ca1e3",
   "results": [
     {
-      "slug": "subsidy-project-period-completion-deadline",
-      "url": "https://hojokin.ciza.co.jp/blog/subsidy-project-period-completion-deadline",
+      "slug": "subsidy-labor-saving-plan-profit-driver",
+      "url": "https://hojokin.ciza.co.jp/blog/subsidy-labor-saving-plan-profit-driver",
       "status": 200,
       "checks": {
         "articleHttp200": true,
