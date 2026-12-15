@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "verifiedAt": "2026-12-02T23:09:20.056Z",
+  "verifiedAt": "2026-12-15T23:08:41.733Z",
   "siteBaseUrl": "https://hojokin.ciza.co.jp",
-  "commit": "9bc52fb7f0ebef2bf0c512415f4859257a9ca1e3",
+  "commit": "a77d32bb6b47699b3062777815da3010eb8df69d",
   "results": [
     {
-      "slug": "subsidy-labor-saving-plan-profit-driver",
-      "url": "https://hojokin.ciza.co.jp/blog/subsidy-labor-saving-plan-profit-driver",
+      "slug": "subsidy-business-plan-sales-evidence",
+      "url": "https://hojokin.ciza.co.jp/blog/subsidy-business-plan-sales-evidence",
       "status": 200,
       "checks": {
         "articleHttp200": true,
