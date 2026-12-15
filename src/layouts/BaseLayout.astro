@@ -127,7 +127,15 @@ const structuredData = {
     {gaMeasurementId && (
       <Fragment>
         <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}></script>
-        <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaMeasurementId}');`} />
+        <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+// 社内アクセスの除外: ?ciza_internal=1 で開いたブラウザは以後「社内」として送る（?ciza_internal=0 で解除）。
+// GA4 の「内部トラフィック」データフィルタで traffic_type=internal を除外する。
+(function(){try{var q=new URLSearchParams(location.search).get('ciza_internal');if(q==='1')localStorage.setItem('ciza_internal','1');if(q==='0')localStorage.removeItem('ciza_internal');window.__cizaInternal=localStorage.getItem('ciza_internal')==='1';}catch(e){window.__cizaInternal=false;}})();
+gtag('js',new Date());
+gtag('config','${gaMeasurementId}',window.__cizaInternal?{traffic_type:'internal'}:{});
+// 相談導線の計測: 相談フォーム（Googleフォーム）へのクリック＝contact_click、メールアドレスのクリック＝email_click。
+// data-cta / data-email を持つリンクはページ側で送っているので二重に送らない。
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';if(/forms\\.gle|docs\\.google\\.com\\/forms/.test(h)&&!a.hasAttribute('data-cta')){gtag('event','contact_click',{cta_location:a.getAttribute('data-event')||'link',page_path:location.pathname});}else if(/^mailto:/.test(h)&&!a.hasAttribute('data-email')){gtag('event','email_click',{page_path:location.pathname});}},true);`} />
       </Fragment>
     )}
   </head>
