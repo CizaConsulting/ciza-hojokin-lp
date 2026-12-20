@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "verifiedAt": "2026-12-15T23:08:41.733Z",
+  "verifiedAt": "2026-12-20T23:08:05.162Z",
   "siteBaseUrl": "https://hojokin.ciza.co.jp",
-  "commit": "a77d32bb6b47699b3062777815da3010eb8df69d",
+  "commit": "4ef06645bbdd2b3e1529d2fc538ddfdf12e5a7a8",
   "results": [
     {
-      "slug": "subsidy-business-plan-sales-evidence",
-      "url": "https://hojokin.ciza.co.jp/blog/subsidy-business-plan-sales-evidence",
+      "slug": "subsidy-wait-for-next-round-or-proceed",
+      "url": "https://hojokin.ciza.co.jp/blog/subsidy-wait-for-next-round-or-proceed",
       "status": 200,
       "checks": {
         "articleHttp200": true,
