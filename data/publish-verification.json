@@ -1,12 +1,72 @@
 {
   "version": 1,
-  "verifiedAt": "2026-12-20T23:08:05.162Z",
+  "verifiedAt": "2026-12-31T06:03:20.839Z",
   "siteBaseUrl": "https://hojokin.ciza.co.jp",
-  "commit": "4ef06645bbdd2b3e1529d2fc538ddfdf12e5a7a8",
+  "commit": "3ae14fc6169917ea227a1fd6f649872eb6f1ecef",
   "results": [
     {
-      "slug": "subsidy-wait-for-next-round-or-proceed",
-      "url": "https://hojokin.ciza.co.jp/blog/subsidy-wait-for-next-round-or-proceed",
+      "slug": "2027-mof-meti-budget-highlights",
+      "url": "https://hojokin.ciza.co.jp/blog/2027-mof-meti-budget-highlights",
+      "status": 200,
+      "checks": {
+        "articleHttp200": true,
+        "listedOnBlogIndex": true,
+        "inSitemap": true,
+        "canonicalMatches": true,
+        "noIndexAbsent": true,
+        "robotsTxtAllows": true,
+        "noDuplicateUrl": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "2027-sme-subsidy-budget-policy",
+      "url": "https://hojokin.ciza.co.jp/blog/2027-sme-subsidy-budget-policy",
+      "status": 200,
+      "checks": {
+        "articleHttp200": true,
+        "listedOnBlogIndex": true,
+        "inSitemap": true,
+        "canonicalMatches": true,
+        "noIndexAbsent": true,
+        "robotsTxtAllows": true,
+        "noDuplicateUrl": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "2027-smea-initial-budget-highlights",
+      "url": "https://hojokin.ciza.co.jp/blog/2027-smea-initial-budget-highlights",
+      "status": 200,
+      "checks": {
+        "articleHttp200": true,
+        "listedOnBlogIndex": true,
+        "inSitemap": true,
+        "canonicalMatches": true,
+        "noIndexAbsent": true,
+        "robotsTxtAllows": true,
+        "noDuplicateUrl": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "meti-sme-earning-power-strategy-2026",
+      "url": "https://hojokin.ciza.co.jp/blog/meti-sme-earning-power-strategy-2026",
+      "status": 200,
+      "checks": {
+        "articleHttp200": true,
+        "listedOnBlogIndex": true,
+        "inSitemap": true,
+        "canonicalMatches": true,
+        "noIndexAbsent": true,
+        "robotsTxtAllows": true,
+        "noDuplicateUrl": true
+      },
+      "ok": true
+    },
+    {
+      "slug": "sme-policy-kpi-2026",
+      "url": "https://hojokin.ciza.co.jp/blog/sme-policy-kpi-2026",
       "status": 200,
       "checks": {
         "articleHttp200": true,
